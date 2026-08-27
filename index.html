@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio - Karrel Ahmad Sayyaaf Abdul Gafur</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Ionicons untuk ikon modern -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="logo">Portofolio<span>.</span></div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects & Sertifikasi</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero / About Section -->
+    <section id="about" class="hero fade-in">
+        <div class="hero-container">
+            <div class="profile-img-container">
+                <img src="Profil.jpeg" alt="Karrel Ahmad Sayyaaf Abdul Gafur" class="profile-img">
+            </div>
+            <div class="hero-content">
+                <span class="badge">Siswa SMK - TKJ</span>
+                <h1>Halo, Saya <span class="highlight">Karrel Ahmad</span></h1>
+                <p>Siswa Teknik Komputer dan Jaringan (TKJ) yang berfokus pada Administrasi Server, Network Engineering, dan Web Development. Selain mahir teknis, saya juga aktif dan berpengalaman dalam manajemen event skala besar.</p>
+                <div class="hero-btns">
+                    <a href="#contact" class="btn btn-primary">Hubungi Saya</a>
+                    <a href="#projects" class="btn btn-secondary">Lihat Sertifikasi</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- My Skills Section -->
+    <section id="skills" class="skills fade-in">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-card">
+                <ion-icon name="hardware-chip-outline"></ion-icon>
+                <h3>Network Administration</h3>
+                <p>Routing, Switching, VLAN, Inter-VLAN Routing, STP, EtherChannel, MikroTik & Cisco Configuration.</p>
+            </div>
+            <div class="skill-card">
+                <ion-icon name="server-outline"></ion-icon>
+                <h3>Server & System Admin</h3>
+                <p>Pengelolaan Linux Server (BIND DNS, Apache/Nginx, SSH) & Windows Server (Active Directory, IIS).</p>
+            </div>
+            <div class="skill-card">
+                <ion-icon name="people-outline"></ion-icon>
+                <h3>Event & Soft Skills</h3>
+                <p>Liaison Officer (LO), Public Relations, Communication, Crisis Management, & Guest Hospitality.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section (BARU) -->
+    <section id="experience" class="experience fade-in">
+        <h2 class="section-title">Event Experience</h2>
+        <div class="experience-card">
+            <div class="exp-img-wrapper">
+                <img src="disnat.jpeg" alt="Liaison Officer 33rd Dies Natalis SMK Telkom Malang" class="exp-img">
+            </div>
+            <div class="exp-info">
+                <span class="project-tag">Event Management</span>
+                <h3>Liaison Officer (LO) - 33rd Dies Natalis SMK Telkom Malang</h3>
+                <p class="exp-sub">Moklet Specta Show • Reuni Akbar</p>
+                <p class="exp-desc">
+                    Bertanggung jawab penuh dalam mengoordinasi dan mengakomodasi tamu undangan VIP, termasuk Alumni SMK Telkom Malang, guest star music band, dan DJ pada puncak acara 'Reuni Akbar'. Peran ini mengasah kemampuan komunikasi, relasi interpersonal, pelayanan tamu (hospitality), serta <em>crisis management</em> dalam lingkungan event bertekanan tinggi.
+                </p>
+                <div class="exp-tags">
+                    <span>Communication</span>
+                    <span>Hospitality</span>
+                    <span>Crisis Management</span>
+                    <span>Event Coordination</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects & Certifications Section -->
+    <section id="projects" class="projects fade-in">
+        <h2 class="section-title">Projects & Sertifikasi</h2>
+        <div class="projects-grid">
+            
+            <!-- Card Sertifikat CCNA -->
+            <div class="project-card cert-card">
+                <div class="cert-img-wrapper" id="openCcnaModal">
+                    <img src="CCNA.png" alt="Preview Sertifikat CCNA" class="cert-preview-img">
+                    <div class="cert-overlay">
+                        <ion-icon name="eye-outline"></ion-icon>
+                        <span>Klik untuk memperbesar</span>
+                    </div>
+                </div>
+                <div class="project-info">
+                    <span class="project-tag">Sertifikasi Resmi</span>
+                    <h3>CCNA: Switching, Routing, and Wireless Essentials</h3>
+                    <p class="cert-date">Diterbitkan oleh <strong>Cisco Networking Academy</strong> • 04 Agustus 2026</p>
+                    <ul class="cert-bullets">
+                        <li>Konfigurasi VLAN & Inter-VLAN routing</li>
+                        <li>Redundansi jaringan menggunakan STP & EtherChannel</li>
+                        <li>Dynamic Address Allocation IPv4 & IPv6</li>
+                        <li>Konfigurasi WLAN dengan WLC & Keamanan Layer 2 Switch</li>
+                    </ul>
+                    <button class="btn-cert" id="btnCcnaModal">Lihat Detail Sertifikat</button>
+                </div>
+            </div>
+
+            <!-- Project Tambahan 1 -->
+            <div class="project-card">
+                <div class="project-info">
+                    <span class="project-tag">Networking & Server</span>
+                    <h3>DNS & Web Server Enterprise</h3>
+                    <p>Konfigurasi server DNS internal BIND (zone file, reverse lookup) dan Web Server untuk domain lokal sekolah secara aman.</p>
+                </div>
+            </div>
+
+            <!-- Project Tambahan 2 -->
+            <div class="project-card">
+                <div class="project-info">
+                    <span class="project-tag">SysAdmin</span>
+                    <h3>Windows Server Deployment</h3>
+                    <p>Setup Active Directory Domain Services (AD DS), Domain Controller, dan pengelolaan hirarki pengguna di Windows Server.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Modal Popup Sertifikat -->
+    <div id="certModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div>
+                    <h3>Sertifikat CCNA: Switching, Routing, and Wireless Essentials</h3>
+                    <p class="modal-subtitle">Karrel Ahmad Sayyaaf Abdul Gafur - Cisco Networking Academy[cite: 1]</p>
+                </div>
+                <span class="close-modal">&times;</span>
+            </div>
+
+            <div class="zoom-controls">
+                <button id="zoomInBtn" title="Perbesar"><ion-icon name="add-outline"></ion-icon></button>
+                <button id="zoomOutBtn" title="Perkecil"><ion-icon name="remove-outline"></ion-icon></button>
+                <button id="resetZoomBtn" title="Reset Ukuran"><ion-icon name="refresh-outline"></ion-icon></button>
+            </div>
+
+            <div class="modal-body">
+                <div class="img-zoom-container">
+                    <img src="CCNA.png.png" id="certImage" alt="Sertifikat CCNA Karrel Ahmad">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Person Section -->
+    <section id="contact" class="contact fade-in">
+        <h2 class="section-title">Contact Me</h2>
+        <p class="contact-subtitle">Tertarik untuk berkolaborasi atau diskusi teknis? Hubungi saya melalui kontak di bawah ini.</p>
+        
+        <div class="contact-cards">
+            <a href="karrelahmad38@gmail.com" class="contact-card">
+                <ion-icon name="mail-outline"></ion-icon>
+                <div>
+                    <h4>Email</h4>
+                    <p>emailanda@gmail.com</p>
+                </div>
+            </a>
+            <a href="https://wa.me/6281949111538" target="_blank" class="contact-card">
+                <ion-icon name="logo-whatsapp"></ion-icon>
+                <div>
+                    <h4>WhatsApp / Phone</h4>
+                    <p>+62 819-4911-1538</p>
+                </div>
+            </a>
+            <a href="https://linkedin.com/in/karrelahmad" target="_blank" class="contact-card">
+                <ion-icon name="logo-linkedin"></ion-icon>
+                <div>
+                    <h4>LinkedIn</h4>
+                    <p>linkedin.com/in/Karrel Ahmad</p>
+                </div>
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Karrel Ahmad Sayyaaf Abdul Gafur. Built with HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
